@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vanilla Node Server</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <p class="eyebrow">Node.js Crash Course</p>
+      <h1>Vanilla HTTP Web Server</h1>
+      <p class="lede">
+        This page is served by Node's built-in <code>http</code>, <code>path</code>,
+        and <code>fs</code> modules without Express or any external framework.
+      </p>
+
+      <section class="panel" aria-labelledby="features-title">
+        <h2 id="features-title">What this server handles</h2>
+        <ul>
+          <li>Maps incoming URLs to files inside <code>public</code>.</li>
+          <li>Sets the correct <code>Content-Type</code> for common assets.</li>
+          <li>Serves a custom 404 page when a file is missing.</li>
+          <li>Blocks directory traversal attempts outside the public folder.</li>
+        </ul>
+      </section>
+
+      <section class="panel" aria-labelledby="status-title">
+        <h2 id="status-title">Client check</h2>
+        <p id="status">Loading client JavaScript...</p>
+      </section>
+    </main>
+
+    <script src="/main.js"></script>
+  </body>
+</html>
